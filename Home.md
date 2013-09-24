@@ -1,5 +1,9 @@
-Stunt Rally wiki is located at [[http://code.google.com/p/vdrift-ogre/wiki/WikiSideNavigation]]
+## Stunt Rally 
 
-Issue tracker is at [[http://code.google.com/p/vdrift-ogre/issues/list]]
+[Wiki pages](http://code.google.com/p/vdrift-ogre/wiki/WikiSideNavigation)
+
+[Forum](http://forum.freegamedev.net/viewforum.php?f=77)
+
+[Issue tracker](http://code.google.com/p/vdrift-ogre/issues/list) (TODO list for developers)
 
 IRC is #stuntrally @ freenode
