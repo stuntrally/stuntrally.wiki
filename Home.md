@@ -1,4 +1,4 @@
-## Stunt Rally 
+### Stunt Rally 
 
 [Wiki pages](http://code.google.com/p/vdrift-ogre/wiki/WikiSideNavigation) (documentation)
 
