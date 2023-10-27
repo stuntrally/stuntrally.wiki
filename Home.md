@@ -2,6 +2,6 @@
 
 [Project homepage](https://stuntrally.tuxfamily.org/)
 
-[Wiki pages](https://stuntrally.tuxfamily.org/wiki/doku.php?id=features) (documentation)
+[Documentation pages](https://github.com/stuntrally/stuntrally/blob/master/docs/_menu.md) are now simply inside docs/.
 
 [Forum](https://forum.freegamedev.net/viewforum.php?f=77) for users
